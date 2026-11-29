@@ -1,0 +1,349 @@
+/*!
+ * K2 Advanced Grids | SPDX-License-Identifier: MIT
+ * MIT License
+ * 
+ * Copyright (c) 2026 Andrey Kholinov
+ * 
+ * Permission is hereby granted, free of charge, to any person obtaining a copy
+ * of this software and associated documentation files (the "Software"), to deal
+ * in the Software without restriction, including without limitation the rights
+ * to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ * copies of the Software, and to permit persons to whom the Software is
+ * furnished to do so, subject to the following conditions:
+ * 
+ * The above copyright notice and this permission notice shall be included in all
+ * copies or substantial portions of the Software.
+ * 
+ * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ * IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ * FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ * AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ * LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ * SOFTWARE.
+ */
+/*! K2 Advanced Grids | Author: Andrey Kholinov, 2026 */
+window.K2AdvancedGridsConfig = {
+    "language": "auto",
+    "defaults": {
+        "export": {
+            "enabled": false
+        },
+        "cardView": {
+            "enabled": false
+        },
+        "rowContextMenu": {
+            "enabled": false
+        },
+        "rowGrouping": {
+            "enabled": false
+        },
+        "cellMerging": {
+            "enabled": false
+        },
+        "dataVisualization": {
+            "enabled": false
+        },
+        "conditionalFormatting": {
+            "enabled": true,
+            "rules": [
+                {
+                    "column": "Status",
+                    "operator": "eq",
+                    "value": "Draft",
+                    "style": {
+                        "badge": true,
+                        "background": "#F1F5F9",
+                        "color": "#475569"
+                    }
+                },
+                {
+                    "column": "Status",
+                    "operator": "eq",
+                    "value": "Pending Approval",
+                    "style": {
+                        "badge": true,
+                        "background": "#FEF3C7",
+                        "color": "#92400E"
+                    }
+                },
+                {
+                    "column": "Status",
+                    "operator": "eq",
+                    "value": "Approved",
+                    "style": {
+                        "badge": true,
+                        "background": "#DCFCE7",
+                        "color": "#166534"
+                    }
+                },
+                {
+                    "column": "Status",
+                    "operator": "eq",
+                    "value": "Partially Delivered",
+                    "style": {
+                        "badge": true,
+                        "background": "#E0E7FF",
+                        "color": "#4338CA"
+                    }
+                },
+                {
+                    "column": "Status",
+                    "operator": "eq",
+                    "value": "Delivered",
+                    "style": {
+                        "badge": true,
+                        "background": "#DBEAFE",
+                        "color": "#1D4ED8"
+                    }
+                },
+                {
+                    "column": "Status",
+                    "operator": "eq",
+                    "value": "Overdue",
+                    "style": {
+                        "badge": true,
+                        "background": "#FEE2E2",
+                        "color": "#B91C1C"
+                    }
+                },
+                {
+                    "column": "Status",
+                    "operator": "eq",
+                    "value": "Cancelled",
+                    "style": {
+                        "badge": true,
+                        "background": "#E5E7EB",
+                        "color": "#6B7280"
+                    }
+                },
+                {
+                    "column": "Budget Variance",
+                    "operator": "lt",
+                    "value": 0,
+                    "style": {
+                        "color": "#DC2626",
+                        "fontWeight": "600"
+                    }
+                },
+                {
+                    "column": "Budget Variance",
+                    "operator": "gt",
+                    "value": 0,
+                    "style": {
+                        "color": "#15803D",
+                        "fontWeight": "600"
+                    }
+                },
+                {
+                    "column": "Order Amount",
+                    "operator": "ge",
+                    "value": 150000,
+                    "style": {
+                        "background": "#EDE9FE",
+                        "color": "#5B21B6",
+                        "fontWeight": "700"
+                    }
+                },
+                {
+                    "column": "Is Urgent",
+                    "operator": "eq",
+                    "value": true,
+                    "style": {
+                        "background": "#FFF7ED"
+                    },
+                    "target": "row"
+                },
+                {
+                    "target": "row",
+                    "logic": "and",
+                    "priority": 100,
+                    "conditions": [
+                        {
+                            "column": "Status",
+                            "operator": "eq",
+                            "value": "Overdue"
+                        },
+                        {
+                            "column": "Is Urgent",
+                            "operator": "eq",
+                            "value": true
+                        }
+                    ],
+                    "style": {
+                        "background": "#FEE2E2"
+                    }
+                }
+            ]
+        },
+        "booleanFormatting": {
+            "enabled": true,
+            "mode": "icon",
+            "alignment": "center",
+            "iconSize": 20,
+            "trueText": "auto",
+            "falseText": "auto",
+            "nullText": "—",
+            "trueColor": "auto",
+            "falseColor": "auto",
+            "columns": {
+                "Is Approved": {
+                    "mode": "icon",
+                    "iconSize": 22,
+                    "trueColor": "#26845B",
+                    "falseColor": "#94A3B8"
+                },
+                "Is Urgent": {
+                    "mode": "badge",
+                    "trueText": "Urgent",
+                    "falseText": "Normal",
+                    "trueColor": "#DC2626",
+                    "falseColor": "#64748B"
+                }
+            }
+        },
+        "preferences": {
+            "enabled": true,
+            "namespace": "K2AdvancedGrids",
+            "allowBrowserScope": true,
+            "saveVisibility": true,
+            "saveOrder": true,
+            "savePinning": true,
+            "saveWidths": true,
+            "savePageSize": true
+        },
+        "columnReordering": {
+            "enabled": true,
+            "allowUserReordering": true,
+            "initialOrder": []
+        },
+        "columnPinning": {
+            "enabled": true,
+            "allowUserPinning": true,
+            "pinnedStart": [
+                "Order Number",
+                "Vendor Name"
+            ],
+            "pinnedEnd": [],
+            "maxPinnedColumns": 3
+        },
+        "columnManagement": {
+            "enabled": true,
+            "showToolbarButton": true,
+            "enableHeaderContextMenu": true,
+            "visibility": {
+                "enabled": true,
+                "requiredColumns": [
+                    "Order Number"
+                ],
+                "hiddenByDefault": [],
+                "preserveHiddenFilters": true
+            }
+        },
+        "columnResize": {
+            "enabled": true,
+            "minWidth": 60,
+            "maxWidth": 800,
+            "handleWidth": 6,
+            "fullHeightHandle": true,
+            "highlightOnHover": true,
+            "indicatorColor": "auto",
+            "indicatorWidth": 2,
+            "autoFitOnDoubleClick": true
+        },
+        "horizontalScroll": {
+            "enabled": true,
+            "defaultColumnWidth": 150,
+            "minColumnWidth": 60,
+            "maxColumnWidth": 800,
+            "columnWidths": {
+                "Order Number": 180,
+                "Vendor Name": 240,
+                "Department": 170,
+                "Category": 180,
+                "Description": 350,
+                "Order Date": 150,
+                "Created On": 210,
+                "Quantity": 110,
+                "Order Amount": 170,
+                "Budget Variance": 170,
+                "Delivery Progress": 170,
+                "Currency": 100,
+                "Status": 190,
+                "Is Approved": 130,
+                "Is Urgent": 130,
+                "Contact Time": 140,
+                "Expected Delivery Date": 180
+            }
+        },
+        "verticalScroll": {
+            "enabled": false
+        },
+        "filtering": {
+            "enabled": true
+        },
+        "activeFilters": {
+            "enabled": true
+        },
+        "aggregation": {
+            "enabled": true,
+            "scope": "filtered",
+            "position": "top",
+            "layout": "kpi",
+            "alignment": "start",
+            "showTitle": false,
+            "showScope": true,
+            "showLabels": true,
+            "showSeparators": false,
+            "items": [
+                {
+                    "operation": "count",
+                    "label": "Total Orders"
+                },
+                {
+                    "column": "Order Amount",
+                    "operation": "sum",
+                    "label": "Total Order Value",
+                    "precision": 2
+                },
+                {
+                    "column": "Order Amount",
+                    "operation": "avg",
+                    "label": "Average Order Value",
+                    "precision": 2
+                },
+                {
+                    "column": "Budget Variance",
+                    "operation": "sum",
+                    "label": "Total Budget Variance",
+                    "precision": 2
+                }
+            ]
+        },
+        "pagination": {
+            "enabled": true,
+            "mode": "classic",
+            "pageSize": 10,
+            "pageSizeOptions": [
+                10,
+                25,
+                50,
+                100
+            ],
+            "allowPageSizeChange": true,
+            "showRecordCount": true,
+            "showPageCount": true,
+            "showFirstLastButtons": true,
+            "resetOnFilter": true,
+            "preserveOnRefresh": true
+        },
+        "autoDetectTypes": true
+    },
+    "grids": [
+        {
+            "areaItemId": "REPLACE_WITH_YOUR_AREAITEMID",
+            "enabled": true
+        }
+    ]
+};
+window.K2GridFiltersConfig = window.K2AdvancedGridsConfig;
