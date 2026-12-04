@@ -1,1 +1,31 @@
-<script>(function(){var base='/Runtime/Runtime/styles/K2AdvancedGrid/',configVersion='0.2.2',engineVersion='1.0.0-beta.1.0-author2';if(window.K2AGExternalLoading||window.K2GridFiltersV2){console.warn('[K2AG] Existing loader or engine detected. Use only one deployment per form.');return;}window.K2AGExternalLoading=true;function load(url){return new Promise(function(resolve,reject){var s=document.createElement('script');s.src=url;s.onload=resolve;s.onerror=function(){reject(new Error('Failed to load '+url));};document.head.appendChild(s);});}load(base+'config/purchase-orders.config.js?v='+encodeURIComponent(configVersion)).then(function(){if(!window.K2AdvancedGridsConfig)throw new Error('Configuration missing');return load(base+'engine/k2ag.engine.js?v='+encodeURIComponent(engineVersion));}).then(function(){if(!window.K2AdvancedGrids||!window.K2AdvancedGrids.instance)throw new Error('Engine initialization failed');console.info('[K2AG] External deployment ready',window.K2AdvancedGrids.version);}).catch(function(e){console.error('[K2AG] External deployment failed',e);}).finally(function(){window.K2AGExternalLoading=false;});})();</script>
+<script>
+(function () {
+    "use strict";
+    var configVersion = "0.2.2";
+    var configUrl = "/Runtime/Runtime/Styles/K2AdvancedGrid/config/purchase-orders.config.js" + "?v=" + encodeURIComponent(configVersion);
+    var engineVersion = "1.0.0-beta.1.0.6";
+    var engineUrl = "/Runtime/Runtime/Styles/K2AdvancedGrid/engine/k2ag.engine.js" + "?v=" + encodeURIComponent(engineVersion);
+    var key = configUrl + "|" + engineUrl;
+    var state = window.__K2AGStudioDeployment;
+    if (state) {
+        if (state.key !== key) console.error("K2AG: another deployment is already loaded on this page. Reload the form with one loader.");
+        return;
+    }
+    state = window.__K2AGStudioDeployment = { key: key, status: "loading" };
+    function fail(message) {
+        state.status = "failed";
+        console.error("K2AG: " + message + " Reload the form after correcting the deployment.");
+    }
+    function load(url, ready) {
+        var script = document.createElement("script");
+        script.src = url;
+        script.onload = ready;
+        script.onerror = function () { fail("Failed to load " + url); };
+        (document.head || document.documentElement).appendChild(script);
+    }
+    load(configUrl, function () {
+        if (!window.K2AdvancedGridsConfig) { fail("Configuration global not found."); return; }
+        load(engineUrl, function () { state.status = "loaded"; });
+    });
+})();
+</script>

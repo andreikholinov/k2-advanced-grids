@@ -21,8 +21,17 @@ The Developer Portal provides:
 - Troubleshooting guide
 - Downloadable runtime packages
 
+## Configuration Studio
+
+**[Launch K2 Advanced Grids Configuration Studio](https://k2advancedgridstudio.pages.dev/)**
+
+The online Studio lets you discover ListView metadata, configure shared defaults and individual ListView overrides, preview features using synthetic records, and generate the configuration JavaScript and DataLabel Loader for your own K2 environment. No customer business records are required.
+
+Studio is an online tool; its source and distribution are not included in this repository or the runtime package. The Engine can also be configured manually using JavaScript without Studio.
+
 ## Key Features
 
+- Quick Search across loaded records, with configurable match highlighting
 - Advanced filtering
 - Pagination and Load More
 - Aggregation and summary indicators
@@ -38,7 +47,7 @@ The Developer Portal provides:
 - Data bars and color scales
 - Persistent user preferences
 - Row context menus
-- Responsive Card View
+- Responsive Card View with an optional hidden table header and icon-based view switcher
 - CSV export
 - Native Excel (.xlsx) export
 - JavaScript API
@@ -46,27 +55,33 @@ The Developer Portal provides:
 
 ## Getting Started
 
-Visit the Developer Portal for complete installation instructions and practical examples.
+1. Review the [Installation & Deployment guide](https://k2advancedgrid.pages.dev/installation-deployment.html), compatibility information and disclaimer. Start in a non-production K2 environment.
+2. Download the matching Engine runtime package from [GitHub Releases](https://github.com/andreikholinov/k2-advanced-grids/releases) or the [Developer Portal Downloads](https://k2advancedgrid.pages.dev/downloads.html). Install the Engine on your K2 Runtime server.
+3. Use [Configuration Studio](https://k2advancedgridstudio.pages.dev/) to generate your configuration and loader, or adapt a JavaScript example in `config/` and the sample loader in `deployment/` manually.
+4. Upload the configuration to your K2 Runtime server and insert the corresponding loader in an HTML-enabled DataLabel on your K2 form. Save and test the form in Runtime.
 
-Experienced developers can proceed directly to the [Downloads section](https://k2advancedgrid.pages.dev/downloads) without completing the training course.
+The sample loader points to `purchase-orders.config.js` under `/Runtime/Runtime/Styles/K2AdvancedGrid/`. Adapt the paths and configuration identifiers to your environment. For upgrades, back up the Engine, configuration and loader; replace the Engine, update the loader's Engine version and verify the existing configurations before production use. Do not overwrite existing application configurations with training examples.
+
+Quick Search is opt-in and searches loaded records only. Match highlighting requires browser support for the CSS Custom Highlight API; filtering remains available without it.
 
 ## Compatibility
 
-The component has been tested on Nintex Automation K2 5.9.1.
+The original component was tested on Nintex Automation K2 5.9.1. Validate the current release against your own K2 version, browser and application configuration before production use.
 
-Additional version compatibility information, browser requirements, and known limitations are documented in the [Compatibility Matrix](https://k2advancedgrid.pages.dev/compatibility-matrix).
+Additional version compatibility information, browser requirements, and known limitations are documented in the [Compatibility Matrix](https://k2advancedgrid.pages.dev/compatibility-matrix.html).
 
 ## Current Version
 
-- **Engine:** 1.0.0-beta.1.0
-- **Developer Portal:** 0.24
+- **Engine:** 1.0.0-beta.1.0.6
+- **Configuration Studio:** online (v0.10.1 release baseline)
+- **Developer Portal:** [online documentation](https://k2advancedgrid.pages.dev/)
 - **Release status:** Beta
 - **License:** MIT
 - **Distribution:** Free of charge
 
 ## License
 
-K2 Advanced Grids is distributed under the MIT License.
+The Engine and original software in this repository are distributed under the MIT License. The separate online Configuration Studio and Developer Portal content are not included in this distribution.
 
 The software may be used, copied, modified, and distributed in commercial and non-commercial projects in accordance with the terms of the license.
 
