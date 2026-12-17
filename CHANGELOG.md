@@ -1,5 +1,26 @@
 # Changelog
 
+## 1.1.0 — Grid Appearance & Themes
+
+### Highlights
+
+- Opt-in appearance profiles: Native K2, Modern, Minimal and Accent Header.
+- Active K2 Style Profile inheritance, contrast-aware accent headers, shared View title, column-header and KPI surfaces, configurable card header surface.
+- Customizable density, header height, text case and weight, row height and striping, radius, grid lines and four selection styles.
+- Preserves native View title visibility and collapsible behavior; correct rounded corners even without a title.
+- Selection remains visible on conditionally formatted rows while preserving visualizations; column AutoFit measures the actual content and spacing.
+- Configuration Studio 0.11.0 provides visual authoring, shared defaults and per-ListView overrides, reset to preset defaults and a real-Engine synthetic Live Preview with simulated Style Profiles.
+
+### Upgrade
+
+Back up the installed Engine, configuration and loader. Replace engine/k2ag.engine.js and update engineVersion to 1.1.0, or regenerate the loader with Studio 0.11.0. Existing configuration files do not need migration. Appearance is disabled unless explicitly enabled; Native K2 keeps original appearance. Modern styling requires CSS color-mix() and :has() support; the appearance layer is skipped on unsupported browsers. Validate on a non-production K2 form before rolling out.
+
+- [Appearance guide](https://k2advancedgrid.pages.dev/styling-themes.html)
+- [Configuration Studio](https://k2advancedgridstudio.pages.dev/)
+- [Installation & Deployment](https://k2advancedgrid.pages.dev/installation-deployment.html)
+
+Independent software, MIT License. Not an official Nintex product.
+
 ## 1.0.0-beta.1.0.6
 
 ### Highlights

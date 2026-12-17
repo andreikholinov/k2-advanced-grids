@@ -13,7 +13,7 @@ The component extends existing ListViews through client-side JavaScript and conf
 The Developer Portal provides:
 
 - Installation and deployment instructions
-- 14 step-by-step training lessons
+- Step-by-step training lessons
 - 7 Developer Reference articles
 - JavaScript API documentation
 - Configuration examples
@@ -31,6 +31,7 @@ Studio is an online tool; its source and distribution are not included in this r
 
 ## Key Features
 
+- Grid Appearance & Themes — Native, Modern, Minimal and Accent Header; active K2 Style Profile inheritance, customizable density, headers, selection, borders and card appearance
 - Quick Search across loaded records, with configurable match highlighting
 - Advanced filtering
 - Pagination and Load More
@@ -62,6 +63,8 @@ Studio is an online tool; its source and distribution are not included in this r
 
 The sample loader points to `purchase-orders.config.js` under `/Runtime/Runtime/Styles/K2AdvancedGrid/`. Adapt the paths and configuration identifiers to your environment. For upgrades, back up the Engine, configuration and loader; replace the Engine, update the loader's Engine version and verify the existing configurations before production use. Do not overwrite existing application configurations with training examples.
 
+[Grid Appearance & Themes](https://k2advancedgrid.pages.dev/styling-themes.html) is opt-in and requires modern CSS support (color-mix and :has). Existing configurations keep their native appearance unless enabled.
+
 Quick Search is opt-in and searches loaded records only. Match highlighting requires browser support for the CSS Custom Highlight API; filtering remains available without it.
 
 ## Compatibility
@@ -72,10 +75,10 @@ Additional version compatibility information, browser requirements, and known li
 
 ## Current Version
 
-- **Engine:** 1.0.0-beta.1.0.6
-- **Configuration Studio:** online (v0.10.1 release baseline)
+- **Engine:** 1.1.0
+- **Configuration Studio:** online (v0.11.0)
 - **Developer Portal:** [online documentation](https://k2advancedgrid.pages.dev/)
-- **Release status:** Beta
+- **Release status:** Release
 - **License:** MIT
 - **Distribution:** Free of charge
 

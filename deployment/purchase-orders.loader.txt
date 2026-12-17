@@ -3,7 +3,7 @@
     "use strict";
     var configVersion = "0.2.2";
     var configUrl = "/Runtime/Runtime/Styles/K2AdvancedGrid/config/purchase-orders.config.js" + "?v=" + encodeURIComponent(configVersion);
-    var engineVersion = "1.0.0-beta.1.0.6";
+    var engineVersion = "1.1.0";
     var engineUrl = "/Runtime/Runtime/Styles/K2AdvancedGrid/engine/k2ag.engine.js" + "?v=" + encodeURIComponent(engineVersion);
     var key = configUrl + "|" + engineUrl;
     var state = window.__K2AGStudioDeployment;

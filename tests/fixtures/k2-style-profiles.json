@@ -1,0 +1,32 @@
+[
+  {
+    "--k2-main-accent-color": "#8439a6",
+    "--list-item-selected-border-color": "#8439a6",
+    "--primary-button-background-color": "#662c80",
+    "--hyperlink-text-color": "#8439a6",
+    "--list-background-color": "#ffffff",
+    "--k2-content-background-color": "#ffffff",
+    "--list-item-text-color": "#666666",
+    "--description-text-color": "#4d4d4d",
+    "--list-border-color": "#b3b3b3",
+    "--panel-border-color": "#cccccc",
+    "--heading2-text-color": "#59306c",
+    "--heading1-text-color": "#59306c",
+    "--page-title-text-color": "#59306c"
+  },
+  {
+    "--k2-main-accent-color": "#1d1f22",
+    "--list-item-selected-border-color": "#1d1f22",
+    "--primary-button-background-color": "#1d1f22",
+    "--hyperlink-text-color": "#1d1f22",
+    "--list-background-color": "#ffffff",
+    "--k2-content-background-color": "#ffffff",
+    "--list-item-text-color": "#666666",
+    "--description-text-color": "#4d4d4d",
+    "--list-border-color": "#b3b3b3",
+    "--panel-border-color": "#cccccc",
+    "--heading2-text-color": "#161616",
+    "--heading1-text-color": "#161616",
+    "--page-title-text-color": "#161616"
+  }
+]

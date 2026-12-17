@@ -1,0 +1,6 @@
+Engine 1.1.0 — release verification
+37 appearance unit checks, 28 startup/lifecycle checks, 13 AutoFit checks passed (Node.js; mocked DOM/style environment where applicable).
+Studio: 22 model checks incl. 144 preset/density/surface/selection combinations and 2 UI structure/behavior checks passed.
+Portal: all local article links and active routes statically validated.
+Engine behavior is unchanged from the accepted beta.10; bundled preview Engine and CSP hash checked.
+Author confirmed real K2 tests on beta.10 / Studio beta.4. Fresh end-to-end browser tests of final release were not run here (browser executable unavailable). Validate on your own environment before production.
