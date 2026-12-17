@@ -1,13 +1,13 @@
 # K2 Advanced Grids — Grid Appearance & Themes
 
-**Engine 1.1.0 · Configuration Studio 0.11.0**
+**Engine 1.1.1 · Configuration Studio 0.11.1**
 
 Grid Appearance & Themes is an opt-in visual layer for your existing K2 ListViews. It uses the active K2 Style Profile and leaves the native appearance unchanged by default.
 
 ## 1. Get started
 
-1. Install Engine 1.1.0 in a non-production environment; back up your existing Engine, configuration and loader. Update the loader's engineVersion to 1.1.0.
-2. In Configuration Studio 0.11.0, open your project and choose Shared Defaults or an individual ListView. Open Grid Appearance & Themes, enable appearance and choose a preset. Use Reset to preset defaults directly below the preset selector to compare preset designs.
+1. Install Engine 1.1.1 in a non-production environment; back up your existing Engine, configuration and loader. Update the loader's engineVersion to 1.1.1.
+2. In Configuration Studio 0.11.1, open your project and choose Shared Defaults or an individual ListView. Open Grid Appearance & Themes, enable appearance and choose a preset. Use Reset to preset defaults directly below the preset selector to compare preset designs.
 3. Set density, header, rows, borders, selection and optional card header surface. Open Live Preview (bottom of the section), choose a simulated Style Profile, choose the View title state and reload the preview. It uses the bundled Engine and synthetic records, not your K2 server.
 4. Generate/download the updated configuration and DataLabel Loader. Deploy to your K2 test environment and increment configVersion when changing configuration. Confirm the real Style Profile and native behavior before production.
 
@@ -106,7 +106,7 @@ K2AdvancedGrids.instance.inspect()
 
 ## 6. Release and validation scope
 
-The final Engine is derived from the accepted 1.1.0-beta.10 build; the corresponding Studio uses that same Engine. The automated tests in this distribution cover normalization, mocked Style Profile resolution and lifecycle, selection styling contracts, AutoFit measurement, and fallback behavior. Actual K2/browser validation remains application-specific; the author validated the beta on a real K2 test server. No blanket certification is implied.
+Engine 1.1.1 is the stable version of the Outline selection hotfix (1.1.1-beta.1), confirmed on a real K2 test form. Studio uses the same Engine. The underlying appearance features were introduced in Engine 1.1.0. The automated tests in this distribution cover normalization, mocked Style Profile resolution and lifecycle, selection styling contracts, AutoFit measurement, and fallback behavior. Actual K2/browser validation remains application-specific; the author validated the beta on a real K2 test server. No blanket certification is implied.
 
 Run tests with Node.js (no dependencies):
 

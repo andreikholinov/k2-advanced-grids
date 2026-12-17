@@ -75,8 +75,8 @@ Additional version compatibility information, browser requirements, and known li
 
 ## Current Version
 
-- **Engine:** 1.1.0
-- **Configuration Studio:** online (v0.11.0)
+- **Engine:** 1.1.1
+- **Configuration Studio:** online (v0.11.1)
 - **Developer Portal:** [online documentation](https://k2advancedgrid.pages.dev/)
 - **Release status:** Release
 - **License:** MIT

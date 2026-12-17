@@ -1,6 +1,5 @@
-Engine 1.1.0 — release verification
-37 appearance unit checks, 28 startup/lifecycle checks, 13 AutoFit checks passed (Node.js; mocked DOM/style environment where applicable).
-Studio: 22 model checks incl. 144 preset/density/surface/selection combinations and 2 UI structure/behavior checks passed.
-Portal: all local article links and active routes statically validated.
-Engine behavior is unchanged from the accepted beta.10; bundled preview Engine and CSP hash checked.
-Author confirmed real K2 tests on beta.10 / Studio beta.4. Fresh end-to-end browser tests of final release were not run here (browser executable unavailable). Validate on your own environment before production.
+Engine 1.1.1 — release verification
+37 appearance unit, 31 startup/lifecycle (including 3 Outline CSS rules), 13 AutoFit checks passed in Node.js using a mocked DOM/style environment where applicable.
+Studio: 23 model checks (including 144 appearance combinations, 1.1.0 project and Discovery JSON compatibility, matching engine and CSP hash); 2 UI checks passed.
+Portal: 31,711 local link references validated; older release entries retained.
+Engine is identical to author-accepted 1.1.1-beta.1 except the version number. The author confirmed the Boolean Outline fix on an actual K2 form. The final packages have not been re-tested on a live K2 server or in a full browser end-to-end run here; validate before production deployment.

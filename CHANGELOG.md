@@ -1,5 +1,22 @@
 # Changelog
 
+## 1.1.1 — Outline Selection Fix
+
+### Fixed
+
+- Row selection in Outline mode now follows the full height of each table cell, including Boolean icon and badge cells. The horizontal outline no longer steps inward when Boolean content is shorter than the row.
+- The frame uses the active accent color and logical start/end edges. Boolean formatting, conditional colors, data visualizations, card appearance and existing configuration semantics are unchanged.
+- Configuration Studio 0.11.1 bundles the same Engine for Live Preview and generates loaders targeting 1.1.1. Existing 1.1.0 projects and discovery data remain supported.
+
+### Upgrade
+
+Back up the installed Engine and loader. Replace `engine/k2ag.engine.js` and set `engineVersion` to `1.1.1` (or regenerate the loader in Studio 0.11.1). No configuration migration is required. Test on a non-production K2 form before rolling out.
+
+- [Developer Portal](https://k2advancedgrid.pages.dev/)
+- [Configuration Studio](https://k2advancedgridstudio.pages.dev/)
+
+Independent software, MIT License. Not an official Nintex product.
+
 ## 1.1.0 — Grid Appearance & Themes
 
 ### Highlights
